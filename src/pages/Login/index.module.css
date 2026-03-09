@@ -1,0 +1,38 @@
+.page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card {
+    background-color: rgba(59, 38, 177, 0.63);
+    border-radius: 20px;
+    width: 60%;
+    height: 60%;
+    overflow: hidden;
+    display: flex;
+}
+
+.cardLeft {
+    flex: 1;
+    position: relative;
+    padding: 15px;
+
+}
+
+.cardRight {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.registro {
+    font-size: 13px;
+    color: #fff;
+    font-weight: lighter;
+    margin-top: 10px;
+}
